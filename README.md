@@ -1,13 +1,13 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/board-mobile.svg">
-  <img src="./assets/board.svg" width="100%" alt="Erick Veríssimo, Full-stack Software Engineer at Bionic / AGYS. Open to opportunities. Core skills: TypeScript, Node.js and Go; Vue 3, React and Next.js; Claude Code with Spec-Driven Development. Now building Oxy Center, a platform for physical security, access control and IoT.">
+  <source media="(max-width: 600px)" srcset="./assets/model-mobile.svg">
+  <img src="./assets/model.svg" width="100%" alt="Erick Veríssimo, Full-stack Software Engineer at Bionic / AGYS, shown as a white architecture model of a secured campus. Frontend: Vue 3, React, Next.js. Backend: TypeScript, Node.js, Go. Workflow: Claude Code with Spec-Driven Development. At the gate: Oxy Center, physical security, access control and IoT. Open to opportunities.">
 </picture>
 
 **[LinkedIn](https://www.linkedin.com/in/erick-veri/)** · **[erickandradesilva@hotmail.com](mailto:erickandradesilva@hotmail.com)** · [Português ↓](#português)
 
 I write software that reaches the physical world: gates that open from a license-plate read, face terminals that decide who walks in, sensors that raise an alert before anyone has to.
 
-### W-01 · Now building: Oxy Center
+### Now building: Oxy Center
 
 At **Bionic / AGYS** I work across the whole stack of Oxy Center, a multi-tenant platform for physical security, access and visitor control, IoT device telemetry, HSE and maintenance.
 
@@ -15,7 +15,7 @@ At **Bionic / AGYS** I work across the whole stack of Oxy Center, a multi-tenant
 - **Frontend:** Vue 3, Vite, Vuetify and Pinia.
 - **Devices:** face-recognition terminals, LPR cameras and gates.
 
-### M-03 · How I work: Spec-Driven Development with Claude Code
+### How I work: Spec-Driven Development with Claude Code
 
 Every change starts as a written spec: a proposal, a design and a task list. Claude Code implements it task by task, and I review each step against the spec. A task only closes with proof, from a test, an API call or the running app, before the change is archived. Clean Architecture and hexagonal boundaries keep that loop safe to run.
 
@@ -28,7 +28,7 @@ Every change starts as a written spec: a proposal, a design and a task list. Cla
 
 ### Selected repositories
 
-| Repository | |
+| Repository | What it is |
 |---|---|
 | [hex-and-clean-arch](https://github.com/erick-andrade1/hex-and-clean-arch) | Node.js backend structured on clean and hexagonal architecture. |
 | [Devbook](https://github.com/erick-andrade1/Devbook) | A complete system in Go: backend, frontend and database. |
@@ -36,14 +36,14 @@ Every change starts as a written spec: a proposal, a design and a task list. Cla
 
 ### Stack
 
-| Sign | Area | Tools |
-|---|---|---|
-| M-01 | Backend and languages | TypeScript, JavaScript, Node.js, Express, Go |
-| M-02 | Frontend | Vue 3, Pinia, Vite, Vuetify, React, Next.js, Tailwind CSS |
-| M-03 | Workflow | Claude Code, Spec-Driven Development, Clean Architecture, hexagonal architecture |
-| | Data | MongoDB, Redis |
+| Area | Tools |
+|---|---|
+| Frontend | Vue 3, Pinia, Vite, Vuetify, React, Next.js, Tailwind CSS |
+| Backend | TypeScript, JavaScript, Node.js, Express, Go |
+| Data | MongoDB, Redis |
+| Workflow | Claude Code, Spec-Driven Development, Clean Architecture, hexagonal architecture |
 
-### E-01 · Open to opportunities
+### Open to opportunities
 
 The fastest way to reach me is **[LinkedIn](https://www.linkedin.com/in/erick-veri/)** or **[e-mail](mailto:erickandradesilva@hotmail.com)**.
 
