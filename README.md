@@ -32,7 +32,7 @@ Every change starts as a written spec: a proposal, a design and a task list. Cla
 |---|---|
 | [hex-and-clean-arch](https://github.com/erick-andrade1/hex-and-clean-arch) | Node.js backend structured on clean and hexagonal architecture. |
 | [Devbook](https://github.com/erick-andrade1/Devbook) | A complete system in Go: backend, frontend and database. |
-| [desafio-tecnico-ISI-TICS](https://github.com/erick-andrade1/desafio-tecnico-ISI-TICS) | Product catalog with discount coupons, built for a technical challenge. |
+| [gestao-produtos-cupons](https://github.com/erick-andrade1/gestao-produtos-cupons) | Product catalog with discount coupons, built for a technical challenge. |
 
 ### Stack
 
